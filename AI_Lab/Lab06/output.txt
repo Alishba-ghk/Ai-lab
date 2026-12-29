@@ -1,0 +1,116 @@
+===== scenario1_handbook.py
+assessment:late score=0.506
+Late submission is normally penalized. Students with illness may request an extension with medical evidence before the deadline.
+===== scenario2_support.py
+returns:damage score=0.373
+For a damaged parcel, contact support within 48 hours and attach photographs of the item and packaging.
+===== scenario3_docs.py
+auth:v2 score=0.431
+Renew an expired API token with POST /v2/token/refresh. Send the refresh_token field; never print its value in logs.
+===== scenario4_workplace.py
+remote:contractor score=0.435
+Contractors may work remotely only when the signed contract explicitly permits remote work.
+===== scenario5_equipment.py
+printer:blank score=0.278
+For blank printer pages: 1. Check ink level. 2. Run the printer cleaning utility. 3. Print a test page. Follow the device manual.
+===== guided_tokens.py
+Whitespace: ['I', "can't", 'submit', 'CS4944', 'late!'] 5
+Word-like: ['I', 'can', 't', 'submit', 'CS4944', 'late'] 6
+Original: I can't submit CS4944 late!
+===== guided_chunks.py
+word windows
+0 73 'Late work is penalized. Illness may qualify for an extension when medical'
+48 122 'an extension when medical evidence is provided. Ask the coordinator first.'
+sentence aware
+0 23 'Late work is penalized.'
+24 95 'Illness may qualify for an extension when medical evidence is provided.'
+96 122 'Ask the coordinator first.'
+===== guided_metrics.py
+Hit@3=0.667; MRR@3=0.500
+===== task1_tokens.py
+Model tokenizer not available on this machine.
+
+Original: 'Hello, world! Ready?'
+  whitespace (3): ['Hello,', 'world!', 'Ready?']
+  word-like  (3): ['Hello', 'world', 'Ready']
+
+Original: "I can't submit late."
+  whitespace (4): ['I', "can't", 'submit', 'late.']
+  word-like  (5): ['I', 'can', 't', 'submit', 'late']
+
+Original: 'mail help@campus.example.edu'
+  whitespace (2): ['mail', 'help@campus.example.edu']
+  word-like  (5): ['mail', 'help', 'campus', 'example', 'edu']
+
+Original: 'Course CS4944 lab-6'
+  whitespace (3): ['Course', 'CS4944', 'lab-6']
+  word-like  (4): ['Course', 'CS4944', 'lab', '6']
+
+Original: ''
+  whitespace (0): []
+  word-like  (0): []
+
+Original: 'میرا پاس ورڈ بھول گیا'
+  whitespace (5): ['میرا', 'پاس', 'ورڈ', 'بھول', 'گیا']
+  word-like  (5): ['میرا', 'پاس', 'ورڈ', 'بھول', 'گیا']
+===== task2_chunks.py
+window_o0: chunks=25 min=9 max=40 repeated_words=0 evidence_intact=3/8
+window_o10: chunks=30 min=19 max=40 repeated_words=250 evidence_intact=7/8
+sentence: chunks=32 min=5 max=40 repeated_words=0 evidence_intact=8/8
+Empty text: [] []
+Short doc: [(0, 11)] [(0, 11)]
+Invalid overlap: Need size > 0 and 0 <= overlap < size
+Long sentence, budget 10: [10, 10, 6]
+Abbreviation: ['Ask Dr.', 'Khan today.']
+===== guided_suggestions.py
+Suggested questions:
+Where do I submit my assignment? (0.570)
+===== task3_retrieval.py
+sentence-transformers not installed: embedding runs skipped.
+tfidf     window_o0  dev  chunks=25 Hit@3=0.250 MRR@3=0.250 index=0.0122s search=0.0028s
+    MISS: I was sick, can I get more time for my assignment? -> got ['library#0', 'assessment#2', 'it_help#1']
+    MISS: Is the late fee fine ever waived? -> got ['fees#1', 'fees#2', 'assessment#1']
+    MISS: Can I renew a book someone else reserved? -> got ['library#0', 'library#2', 'fees#1']
+tfidf     window_o0  test chunks=25 Hit@3=0.500 MRR@3=0.375 index=0.0122s search=0.0023s
+    MISS: How much money is returned if I withdraw in the first two weeks? -> got ['assessment#4', 'fees#0', 'fees#3']
+    MISS: My account got locked, when will it open again? -> got ['it_help#2', 'assessment#3', 'postgrad#1']
+tfidf     window_o10 dev  chunks=30 Hit@3=0.750 MRR@3=0.625 index=0.0024s search=0.0025s
+    MISS: I was sick, can I get more time for my assignment? -> got ['library#0', 'assessment#0', 'it_help#2']
+tfidf     window_o10 test chunks=30 Hit@3=0.750 MRR@3=0.625 index=0.0024s search=0.0023s
+    MISS: How much money is returned if I withdraw in the first two weeks? -> got ['fees#3', 'fees#0', 'fees#4']
+tfidf     sentence   dev  chunks=32 Hit@3=0.750 MRR@3=0.583 index=0.0023s search=0.0026s
+    MISS: I was sick, can I get more time for my assignment? -> got ['library#3', 'library#0', 'assessment#5']
+tfidf     sentence   test chunks=32 Hit@3=1.000 MRR@3=0.875 index=0.0023s search=0.0025s
+===== guided_chatbot.py transcript
+You: How do I reset my password?
+Bot: Use the recovery link on the login page. [source: it_help.txt]
+You: forgot password
+Bot: Possible matches; choose or rephrase your question:
+How do I reset my password? (similarity 0.308)
+Where do I submit my assignment? (similarity 0.000)
+Can illness justify a late submission? (similarity 0.000)
+You: 
+Bot: Please enter a question.
+You: volcano geology
+Bot: No matching FAQ. Please contact the help desk.
+===== document_chatbot.py transcript
+You: password recovery link expires
+Candidate evidence (not a verified answer). Check that it applies to you:
+1. it_help#0 [0:258] score=0.508
+   This synthetic technology guide supports students of an imaginary college. To reset a forgotten password, select the recovery link on the login page and follow the message sent to your registered email address. The recovery link expires after thirty minutes.
+2. it_help#1 [185:421] score=0.329
+   registered email address. The recovery link expires after thirty minutes. If you no longer have access to the registered email, visit the help desk with your student card so that staff can verify your identity. Never share a password or
+3. it_help#2 [364:614] score=0.073
+   staff can verify your identity. Never share a password or a one time code with anyone, including staff. Accounts are locked after five failed attempts and unlock automatically after fifteen minutes. Campus wireless access uses the same account as the
+You: 
+Please enter a question.
+You: volcano geology
+No matching evidence. Please contact the help desk.
+You: What is the hostel room rent?
+Candidate evidence (not a verified answer). Check that it applies to you:
+1. assessment#2 [379:608] score=0.255
+   However, a student who is ill may receive an extension when medical evidence is sent to the coordinator within three days. Work that is more than five days late receives no marks. Group assignments require one upload by the group
+2. fees#2 [345:567] score=0.239
+   match the record. A late payment fine of five hundred rupees is added after the due date. The fine is waived only when a written instalment plan was approved before the due date. Course registration stays on hold while any
+3. library#4 [665:926] score=0.223
+   booking is cancelled when nobody arrives within fifteen minutes of the start time. Food is not allowed near the shelves, although closed water bottles are permitted. Students must clear all library dues before receiving their final transcript, and the librarian

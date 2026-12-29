@@ -1,0 +1,26 @@
+Query: I need help with the library
+Service: Library
+Route: Helpdesk -> Block A -> Library
+The library handles borrowing and study rooms.
+
+Query: Where is the registration office?
+Service: Registration
+Route: Helpdesk -> Block A -> Registration
+Registration handles course enrollment.
+
+Query: I feel sick!
+Service: Medical Room
+Route: Helpdesk -> Block B -> Cafeteria -> Medical Room
+Go to the medical room. In an emergency call for help.
+
+Query: When is my exam result?
+Service: Exam Office
+Route: Helpdesk -> Block A -> Registration -> Exam Office
+The exam office handles results.
+
+Query: Where can I park?
+I did not understand. Try words like library, fee, exam, registration or medical.
+
+Query: 
+I did not understand. Try words like library, fee, exam, registration or medical.
+

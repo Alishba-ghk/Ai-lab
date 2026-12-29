@@ -1,0 +1,6 @@
+Create a single-page Python Flask app (app.py) for a regression model saved as model.pkl (scikit-learn
+LinearRegression, load once with joblib). Target: diabetes progression score. Features in this exact order:
+age, bmi, bp, s1, s2, s3, s4, s5, s6 (all numeric) and sex_2 (0 or 1).
+Requirements: one labelled input per feature, a Predict button, the prediction shown clearly, range and
+type validation with a helpful error message, a note that the result is only a model estimate, keep the code
+short and simple. Run command: python app.py

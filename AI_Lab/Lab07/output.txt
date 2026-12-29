@@ -1,0 +1,22 @@
+Query: Where can I get help with registration?
+Tokens: ['where', 'can', 'i', 'get', 'help', 'with', 'registration']
+Service: Registration Office
+Route: Helpdesk -> Admin Block -> Registration Office
+Tip: Bring your student card and course list. (demo advice, not official)
+
+Query: I want to pay my fee challan
+Tokens: ['i', 'want', 'to', 'pay', 'my', 'fee', 'challan']
+Service: Accounts Office
+Route: Helpdesk -> Admin Block -> Accounts Office
+Tip: Keep your payment slip with you. (demo advice, not official)
+
+Query: My wifi password is not working
+Tokens: ['my', 'wifi', 'password', 'is', 'not', 'working']
+Service: IT Lab
+Route: Helpdesk -> Student Center -> IT Lab
+Tip: Never share your password. (demo advice, not official)
+
+Query: Where is the cricket ground?
+Tokens: ['where', 'is', 'the', 'cricket', 'ground']
+Sorry, I could not identify a service. Please visit the Helpdesk.
+

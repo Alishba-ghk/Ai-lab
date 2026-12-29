@@ -1,0 +1,13 @@
+===== lab1_compare.py
+case | symbolic | threshold | disagreement
+complete_high | Review | Review | False
+complete_low | Hold | Review | True
+incomplete_high | Hold | Review | True
+boundary | Review | Review | False
+score_69 | Hold | Review | True
+prob_69 | Review | Hold | True
+===== lab1_rules.py
+input=(85, True, 90, True) expected=Review actual=Review reason=all four conditions passed
+input=(85, True, 60, True) expected=Hold actual=Hold reason=attendance is below 75%
+input=(85, True, 90, False) expected=Hold actual=Hold reason=fee is not cleared
+input=(70, True, 75, True) expected=Review actual=Review reason=all four conditions passed

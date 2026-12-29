@@ -1,0 +1,20 @@
+===== lab2_check.py
+All 5 checks passed
+===== lab2_model.py
+previous | percept | target | command
+None | (29, True) | COOL | SEND
+COOL | (29, True) | COOL | no command
+COOL | (26, True) | IDLE | SEND
+IDLE | (20, True) | IDLE | no command
+IDLE | (19, True) | WARM | SEND
+WARM | (29, False) | ECO | SEND
+ECO | (26.1, True) | COOL | SEND
+COOL | (25.9, True) | IDLE | SEND
+IDLE | (26.1, True) | COOL | SEND
+===== lab2_percepts.py
+1 (29, True) target mode COOL
+2 (29, True) target mode COOL
+3 (20, True) target mode IDLE
+4 (26, True) target mode IDLE
+5 (19, True) target mode WARM
+6 (29, False) target mode ECO

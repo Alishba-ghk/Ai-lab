@@ -1,0 +1,33 @@
+===== lab3_bfs_dfs.py
+BFS
+  processed A | queue: ['B', 'C']
+  processed B | queue: ['C', 'D', 'E']
+  processed C | queue: ['D', 'E', 'F']
+  processed D | queue: ['E', 'F']
+  processed E | queue: ['F', 'G']
+  processed F | queue: ['G']
+  processed G | queue: []
+BFS path: ['A', 'B', 'E', 'G'] | visit order: ['A', 'B', 'C', 'D', 'E', 'F', 'G']
+DFS
+  processed A | stack (top last): ['C', 'B']
+  processed B | stack (top last): ['C', 'E', 'D']
+  processed D | stack (top last): ['C', 'E']
+  processed E | stack (top last): ['C', 'G']
+  processed G | stack (top last): ['C']
+DFS path: ['A', 'B', 'E', 'G'] | visit order: ['A', 'B', 'D', 'E', 'G']
+===== lab3_depth_search.py
+DLS limit 1 -> ('CUTOFF', None)
+DLS limit 2 -> ('CUTOFF', None)
+DLS limit 3 -> ('FOUND', ['A', 'B', 'E', 'G'])
+DLS limit 4 -> ('FOUND', ['A', 'B', 'E', 'G'])
+IDDFS max 1 -> status, path, limits: ('CUTOFF', None, [0, 1])
+IDDFS max 2 -> status, path, limits: ('CUTOFF', None, [0, 1, 2])
+IDDFS max 3 -> status, path, limits: ('FOUND', ['A', 'B', 'E', 'G'], [0, 1, 2, 3])
+IDDFS max 4 -> status, path, limits: ('FOUND', ['A', 'B', 'E', 'G'], [0, 1, 2, 3])
+Start = goal: ('FOUND', ['A'])
+Unreachable: ('FAILURE', None, [0, 1, 2, 3])
+Cycle graph: ('FOUND', ['A', 'B', 'C'], [0, 1, 2])
+===== lab3_ucs.py
+UCS processing order (node, cost): [('A', 0), ('B', 1), ('C', 2), ('E', 2), ('D', 3), ('G', 3)]
+UCS path: ['A', 'B', 'E', 'G'] cost: 3 | checked sum: 3 | edges: 3
+BFS path: ['A', 'C', 'G'] cost: 12 | edges: 2

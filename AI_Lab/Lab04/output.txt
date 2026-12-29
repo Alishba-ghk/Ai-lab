@@ -1,0 +1,30 @@
+===== lab4_astar_audit.py
+admissible S: h=5 <= true=6 -> True
+admissible A: h=4 <= true=5 -> True
+admissible B: h=4 <= true=5 -> True
+admissible C: h=2 <= true=3 -> True
+admissible G: h=0 <= true=0 -> True
+consistent S->A: 5 <= 1+4 -> True
+consistent S->B: 5 <= 4+4 -> True
+consistent A->C: 4 <= 2+2 -> True
+consistent B->G: 4 <= 5+0 -> True
+consistent C->G: 2 <= 3+0 -> True
+
+A* with supplied heuristic
+expand S: g=0 h=5 f=5 | frontier: ['A(g=1,h=4,f=5)', 'B(g=4,h=4,f=8)']
+expand A: g=1 h=4 f=5 | frontier: ['C(g=3,h=2,f=5)', 'B(g=4,h=4,f=8)']
+expand C: g=3 h=2 f=5 | frontier: ['G(g=6,h=0,f=6)', 'B(g=4,h=4,f=8)']
+goal G: g=6  path=['S', 'A', 'C', 'G']  expanded=['S', 'A', 'C'] count=3
+
+UCS control (h = 0)
+expand S: g=0 h=0 f=0 | frontier: ['A(g=1,h=0,f=1)', 'B(g=4,h=0,f=4)']
+expand A: g=1 h=0 f=1 | frontier: ['C(g=3,h=0,f=3)', 'B(g=4,h=0,f=4)']
+expand C: g=3 h=0 f=3 | frontier: ['B(g=4,h=0,f=4)', 'G(g=6,h=0,f=6)']
+expand B: g=4 h=0 f=4 | frontier: ['G(g=6,h=0,f=6)']
+goal G: g=6  path=['S', 'A', 'C', 'G']  expanded=['S', 'A', 'C', 'B'] count=4
+
+A* with overestimate h(C)=10 (true cost 3)
+expand S: g=0 h=5 f=5 | frontier: ['A(g=1,h=4,f=5)', 'B(g=4,h=4,f=8)']
+expand A: g=1 h=4 f=5 | frontier: ['B(g=4,h=4,f=8)', 'C(g=3,h=10,f=13)']
+expand B: g=4 h=4 f=8 | frontier: ['G(g=9,h=0,f=9)', 'C(g=3,h=10,f=13)']
+goal G: g=9  path=['S', 'B', 'G']  expanded=['S', 'A', 'B'] count=3

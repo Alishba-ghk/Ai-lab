@@ -1,0 +1,9 @@
+===== lab5_minimax.py
+Tree 5.1 (padded)      Minimax     leaves=[3, 5, 2, 9, 0, 7, 0, 0] value=5 evaluated=8
+Tree 5.1 (padded)      Alpha-Beta  leaves=[3, 5, 2, 9, 0, 7, 0, 0] value=5 evaluated=8
+Tree 5.2               Minimax     leaves=[3, 5, 2, 9, 3, 5, 2, 9] value=5 evaluated=8
+Tree 5.2               Alpha-Beta  leaves=[3, 5, 2, 9, 3, 5, 2, 9] value=5 evaluated=6
+5.2 good ordering      Minimax     leaves=[5, 3, 9, 2, 5, 3, 9, 2] value=5 evaluated=8
+5.2 good ordering      Alpha-Beta  leaves=[5, 3, 9, 2, 5, 3, 9, 2] value=5 evaluated=5
+5.2 other ordering     Minimax     leaves=[9, 2, 5, 3, 9, 2, 5, 3] value=5 evaluated=8
+5.2 other ordering     Alpha-Beta  leaves=[9, 2, 5, 3, 9, 2, 5, 3] value=5 evaluated=8

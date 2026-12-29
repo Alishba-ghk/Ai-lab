@@ -1,0 +1,66 @@
+Shape: (442, 11) 
+Columns: ['age', 'sex', 'bmi', 'bp', 's1', 's2', 's3', 's4', 's5', 's6', 'target']
+<class 'pandas.DataFrame'>
+RangeIndex: 442 entries, 0 to 441
+Data columns (total 11 columns):
+ #   Column  Non-Null Count  Dtype  
+---  ------  --------------  -----  
+ 0   age     442 non-null    float64
+ 1   sex     442 non-null    float64
+ 2   bmi     442 non-null    float64
+ 3   bp      442 non-null    float64
+ 4   s1      442 non-null    float64
+ 5   s2      442 non-null    float64
+ 6   s3      442 non-null    float64
+ 7   s4      442 non-null    float64
+ 8   s5      442 non-null    float64
+ 9   s6      442 non-null    float64
+ 10  target  442 non-null    float64
+dtypes: float64(11)
+memory usage: 38.1 KB
+        count    mean    std    min     25%     50%     75%     max
+age     442.0   48.52  13.11  19.00   38.25   50.00   59.00   79.00
+sex     442.0    1.47   0.50   1.00    1.00    1.00    2.00    2.00
+bmi     442.0   26.38   4.42  18.00   23.20   25.70   29.28   42.20
+bp      442.0   94.65  13.83  62.00   84.00   93.00  105.00  133.00
+s1      442.0  189.14  34.61  97.00  164.25  186.00  209.75  301.00
+s2      442.0  115.44  30.41  41.60   96.05  113.00  134.50  242.40
+s3      442.0   49.79  12.93  22.00   40.25   48.00   57.75   99.00
+s4      442.0    4.07   1.29   2.00    3.00    4.00    5.00    9.09
+s5      442.0    4.64   0.52   3.26    4.28    4.62    5.00    6.11
+s6      442.0   91.26  11.50  58.00   83.25   91.00   98.00  124.00
+target  442.0  152.13  77.09  25.00   87.00  140.50  211.50  346.00
+
+Missing values:
+ age       0
+sex       0
+bmi       0
+bp        0
+s1        0
+s2        0
+s3        0
+s4        0
+s5        0
+s6        0
+target    0
+Duplicate rows: 0
+Sex codes:
+ sex
+1.0    235
+2.0    207
+
+Correlation with target:
+ target    1.000
+bmi       0.586
+s5        0.566
+bp        0.441
+s4        0.430
+s6        0.382
+s1        0.212
+age       0.188
+s2        0.174
+sex       0.043
+s3       -0.395
+
+Rows before: 442 after: 442
+Processed columns: ['age', 'bmi', 'bp', 's1', 's2', 's3', 's4', 's5', 's6', 'target', 'sex_2']

@@ -1,0 +1,62 @@
+[
+ {
+  "split": "dev",
+  "query": "I was sick, can I get more time for my assignment?",
+  "doc": "assessment",
+  "evidence": "However, a student who is ill may receive an extension when medical evidence is sent to the coordinator within three days."
+ },
+ {
+  "split": "dev",
+  "query": "Is the late fee fine ever waived?",
+  "doc": "fees",
+  "evidence": "The fine is waived only when a written instalment plan was approved before the due date."
+ },
+ {
+  "split": "dev",
+  "query": "How long does the password recovery link work?",
+  "doc": "it_help",
+  "evidence": "The recovery link expires after thirty minutes."
+ },
+ {
+  "split": "dev",
+  "query": "Can I renew a book someone else reserved?",
+  "doc": "library",
+  "evidence": "Reserved books cannot be renewed."
+ },
+ {
+  "split": "test",
+  "query": "How much money is returned if I withdraw in the first two weeks?",
+  "doc": "fees",
+  "evidence": "Withdrawal during the first two weeks returns half of the tuition fee"
+ },
+ {
+  "split": "test",
+  "query": "My account got locked, when will it open again?",
+  "doc": "it_help",
+  "evidence": "Accounts are locked after five failed attempts and unlock automatically after fifteen minutes."
+ },
+ {
+  "split": "test",
+  "query": "What is the penalty per day for an overdue book?",
+  "doc": "library",
+  "evidence": "Overdue books are charged twenty rupees for each day"
+ },
+ {
+  "split": "test",
+  "query": "Do postgraduate students need supervisor approval for an extension?",
+  "doc": "postgrad",
+  "evidence": "An extension requires approval from the supervisor before the deadline"
+ },
+ {
+  "split": "unanswerable",
+  "query": "What is the hostel room rent?",
+  "doc": null,
+  "evidence": null
+ },
+ {
+  "split": "unanswerable",
+  "query": "When does the swimming pool open?",
+  "doc": null,
+  "evidence": null
+ }
+]
